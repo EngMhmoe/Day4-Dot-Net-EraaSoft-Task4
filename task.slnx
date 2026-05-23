@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="main task/main task.csproj" />
+  <Project Path="Task-bouns/Task-bouns.csproj" />
+</Solution>
